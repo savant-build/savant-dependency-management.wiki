@@ -4,8 +4,8 @@ The **org.savantbuild.dep.DependencyService** interface provides the **publish**
 
 ```java
 Output output = new SystemOutOutput(false);
-Artifact artifact = new Artifact("com.example:my-project:1.0.0-{integration}", License.Apachev2)
-ArtifactMetaData amd = new ArtifactMetaData(dependencies, License.Apachev2);
+Artifact artifact = new Artifact("com.example:my-project:1.0.0-{integration}", MapBuilder.simpleMap(License.ApacheV2_0, null))
+ArtifactMetaData amd = new ArtifactMetaData(dependencies, MapBuilder.simpleMap(License.ApacheV2_0, null));
 Publication publication = new Publication(artifact, amd,
     Paths.resolve("build/jars/my-project-1.0.0.jar"),
     Paths.resolve("build/jars/my-project-1.0.0-src.jar"));
@@ -22,8 +22,8 @@ To publish an artifact to a remote repository, you simply need to change the Pub
 
 ```java
 Output output = new SystemOutOutput(false);
-Artifact artifact = new Artifact("com.example:my-project:1.0.0", License.Apachev2)
-ArtifactMetaData amd = new ArtifactMetaData(dependencies, License.Apachev2);
+Artifact artifact = new Artifact("com.example:my-project:1.0.0", MapBuilder.simpleMap(License.ApacheV2_0, null))
+ArtifactMetaData amd = new ArtifactMetaData(dependencies, MapBuilder.simpleMap(License.ApacheV2_0, null));
 Publication publication = new Publication(artifact, amd,
     Paths.resolve("build/jars/my-project-1.0.0.jar"),
     Paths.resolve("build/jars/my-project-1.0.0-src.jar"));

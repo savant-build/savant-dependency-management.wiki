@@ -34,7 +34,7 @@ You can see that there are multiple versions of various dependencies in the grap
 To build a DependencyGraph, you must first build an Artifact object for your project. If you are embedding the dependency management library, you can mock this object out. Here's an example:
 
 ```java
-Artifact project = new Artifact("com.example:my-project:1.0", License.Apachev2);
+Artifact project = new Artifact("com.example:my-project:1.0", MapBuilder.simpleMap(License.ApacheV2_0, null));
 ```
 
 Next, you need to construct the base set of Dependencies that will be resolved. This is done via the **org.savantbuild.dep.domain.Dependencies** class. Here is an example:
