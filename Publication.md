@@ -1,4 +1,4 @@
-Publishing artifacts is the process of copying the artifacts into a Savant repository or local cache (which is just a local Savant repository). To publish artifacts you need the define the publication and the workflow used to publish it.
+Publishing artifacts is the process of copying the artifacts into a Savant repository or local cache (which is just a local Savant repository). To publish artifacts you need to define the publication and the workflow used to publish it.
 
 The **org.savantbuild.dep.DependencyService** interface provides the **publish** method that is used to publish artifacts. Here is an example of constructing the necessary Objects and publishing an integration build of an artifact:
 
