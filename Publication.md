@@ -32,4 +32,4 @@ DependencyService service = new DefaultDependencyService(output);
 service.publish(publication, workflow);
 ```
 
-This publishes the same artifact to a SubVersion repository. This type of publication is used when a project is released.
+This publishes the same artifact to a Subversion repository. This type of publication is used when a project is released.
