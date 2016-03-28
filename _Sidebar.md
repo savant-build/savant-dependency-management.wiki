@@ -3,5 +3,5 @@
 * [[Home]]
 * [[Resolution]]
 * [[Publication]]
-* [JavaDoc](https://inversoft.github.io/savant-dependency-management/index.html)
+* [JavaDoc](http://www.inversoft.org/savant-dependency-management/)
 * [Main Savant Build Docs](https://github.com/inversoft/savant-core/wiki)
